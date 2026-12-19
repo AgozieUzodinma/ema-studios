@@ -109,7 +109,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 @keyframes sway{0%,100%{transform:rotate(-.6deg)}50%{transform:rotate(.6deg)}}
 @keyframes shd{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.86);opacity:.7}}
 @keyframes scr{to{background-position:0 -68px}}
-@media(max-width:900px){#top{padding:96px 0 80px;min-height:auto}.hin{grid-template-columns:1fr}.stage{order:-1;height:470px;transform:scale(.78);transform-origin:top center;margin:-10px 0 0}.shd{display:none}}
+@media(max-width:900px){#top{padding:96px 0 80px;min-height:auto}.hin{grid-template-columns:1fr}.stage{height:470px;transform:scale(.78);transform-origin:top center;margin:44px 0 -60px}.strap{top:-40px;height:220px}.shd{display:none}.scr{display:none}}
 </style>
 <section id="top" aria-labelledby="hh">
   <div class="wrap hin">
@@ -132,7 +132,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
             <div class="stk">FROM<br>₦250K</div>
             <div class="nm">Studio Pass</div>
             <div class="sub">Meet our co-founders</div>
-            <div class="row"><span>Access<br><b>All designs</b></span><span>Valid for<br><b>Your next website</b></span></div>
+            <div class="row"><span>Access<br><b>All designs</b></span><span>Valid for<br><b>Web &amp; brand</b></span></div>
                       </div>
           <div class="face back">Em &amp; A</div>
         </div>
@@ -146,7 +146,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 <!-- ============ SHOWCASE ============ -->
 <style>
 #explore{--hc:#fff;background:var(--k);color:#fff;padding:110px 0 60px}
-.sh-top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:40px}
+.sh-top{margin-bottom:28px}
 .sh-top h2{font-size:clamp(40px,5.4vw,76px);font-weight:800;letter-spacing:-.05em;margin-top:16px}
 .sh-top p{color:#A9AACB;margin:0;font-size:17px;max-width:480px}
 .tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:16px 0;border-block:1px solid var(--dl);position:sticky;top:72px;z-index:20;background:rgba(11,10,36,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
@@ -163,8 +163,13 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 .srch svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);opacity:.5}
 .note{font-size:13px;color:var(--mu);margin:14px 0 0}
 .col{padding-top:70px}
-.col-h{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;margin-bottom:30px;padding-bottom:26px;border-bottom:1px solid var(--dl)}
-.col-h h3{font-size:clamp(30px,3.6vw,50px);font-weight:700;margin:10px 0 12px}
+.col-h{margin-bottom:30px;padding-bottom:22px;border-bottom:1px solid var(--dl)}
+.col-h h3 .cn{color:var(--c);margin-right:14px}.col-h h3 .cm{color:#A9AACB;font-weight:600}
+.csub{margin:10px 0 0;color:#A9AACB;font-size:14px}
+a.card{text-decoration:none;color:inherit;border-radius:14px}
+.card .go{font-size:14px;font-weight:600;color:#fff;text-decoration:underline;text-decoration-color:#3C3B7A;text-underline-offset:4px;transition:color .2s,text-decoration-color .2s}
+.card:hover .go,.card:focus-visible .go{color:var(--c);text-decoration-color:var(--c)}
+.col-h h3{font-size:clamp(26px,3.2vw,44px);font-weight:700;margin:0;line-height:1.15}
 .col-h p{color:#A9AACB;margin:0;max-width:600px}
 .pk{display:flex;flex-direction:column;align-items:flex-end;gap:4px;text-align:right}
 .pk b{font-family:var(--h);font-size:clamp(24px,2.6vw,34px);letter-spacing:-.03em}
@@ -208,6 +213,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 .cc2 .bts{display:flex;flex-wrap:wrap;gap:10px}.cc2 .btn.b-out{background:transparent;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)}.cc2 .btn.b-out:hover{background:transparent;color:var(--c);box-shadow:inset 0 0 0 1px var(--c)}
 .bvis{border:0;padding:clamp(14px,2.4vw,28px);display:grid;place-items:center;cursor:pointer;width:100%}
 .bvis .pv{width:100%;box-shadow:0 24px 50px rgba(2,1,40,.5);transition:transform .5s cubic-bezier(.2,.7,.2,1)}.bvis:hover .pv{transform:translateY(-4px) scale(1.015)}
+@media(max-width:900px){.cs.bcs{flex-direction:column;overflow:visible;scroll-snap-type:none;margin-right:0;gap:18px}.bcs .cc2{flex:none;width:100%}.bc-h .cu-nav{display:none}}
 .tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:18px}
 .tier{border-radius:20px;padding:26px 24px;box-shadow:inset 0 0 0 1px var(--dl);background:var(--k3);display:flex;flex-direction:column;gap:16px;transition:box-shadow .3s,transform .3s}
 .tier:hover{box-shadow:inset 0 0 0 1px var(--c);transform:translateY(-3px)}
@@ -224,15 +230,9 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 </style>
 <section id="explore" aria-labelledby="exh">
   <div class="wrap">
-    <div class="sh-top rv">
-      <div><div class="lab">Our services</div><h2 id="exh">Websites and brands, <span style="color:#A9AACB;font-weight:700">designed around your business.</span></h2></div>
-      <p>Every design here is a starting point, organised by package so you can see exactly what you get and what it costs. Pick one, and we adapt it to your brand, content and goals.</p>
-    </div>
+    <div class="sh-top rv"><h2 id="exh">Our services</h2></div>
     <div class="tools" role="toolbar" aria-label="Filter designs by package">
       <div class="tabs" id="tabs"></div><button class="share" id="share" type="button"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span id="shareTx">Copy link</span></button>
-      <label class="srch"><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search designs</span>
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="q" type="search" placeholder="Search by name or style" autocomplete="off"></label>
       <p class="shst" id="shst" role="status"></p>
     </div>
     <p class="note">All designs shown are demo concepts created by Em &amp; A Studios to show what each package can look like. They are not client projects.</p>
@@ -370,12 +370,12 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 
 <section id="how" aria-labelledby="howh">
   <div class="wrap">
-    <div class="sec-h rv"><div><div class="lab">How our websites work</div><h2 id="howh">Explore. Choose. Customise. Launch.</h2></div><p>From the first scroll through the gallery to the day your website goes live, the path is short and clear.</p></div>
+    <div class="sec-h rv"><div><div class="lab">How it works</div><h2 id="howh">Explore. Choose. Customise. Launch.</h2></div><p>Whether you need a website, a brand identity or both, the path is short and clear.</p></div>
     <div class="steps">
-      <div class="step rv"><div class="n">01</div><h3>Explore</h3><p>Browse the website gallery and discover designs that suit your business and preferences.</p></div>
-      <div class="step rv"><div class="n">02</div><h3>Select</h3><p>Choose a website design and the package that matches your business needs.</p></div>
-      <div class="step rv"><div class="n">03</div><h3>Customise</h3><p>We adapt the design using your brand identity, content, imagery and requirements.</p></div>
-      <div class="step rv"><div class="n">04</div><h3>Launch</h3><p>We test, publish and hand over your website.</p></div>
+      <div class="step rv"><div class="n">01</div><h3>Explore</h3><p>Browse website designs and brand identity concepts to find a direction you love.</p></div>
+      <div class="step rv"><div class="n">02</div><h3>Choose</h3><p>Pick a website package, a branding tier, or both, to fit your goals and budget.</p></div>
+      <div class="step rv"><div class="n">03</div><h3>Customise</h3><p>We shape everything around your business: your logo, colours, content and imagery.</p></div>
+      <div class="step rv"><div class="n">04</div><h3>Launch</h3><p>We deliver your brand files, publish your website and hand it all over.</p></div>
     </div>
   </div>
 </section>
@@ -459,14 +459,15 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 
 <!-- ============ HOW IT WORKS ============ -->
 <style>
-#how{padding:120px 0}
+#how{padding:84px 0}
+#how .sec-h{margin-bottom:34px}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--n)}
-.step{padding:26px 24px 10px 0;border-right:1px solid var(--line);margin-right:24px}
+.step{padding:18px 24px 6px 0;border-right:1px solid var(--line);margin-right:24px}
 .step:last-child{border-right:0;margin-right:0}
-.step .n{font-family:var(--h);font-size:clamp(56px,6vw,96px);font-weight:800;letter-spacing:-.06em;line-height:1;color:var(--g2);transition:color .6s}
+.step .n{font-family:var(--h);font-size:clamp(26px,2.4vw,34px);font-weight:800;letter-spacing:-.06em;line-height:1;color:var(--g2);transition:color .6s}
 .step.in .n{color:var(--n)}
-.step.in .n::after{content:"";display:block;width:36px;height:4px;border-radius:2px;background:var(--c);margin-top:14px}
-.step h3{font-size:24px;margin:20px 0 10px;letter-spacing:-.02em}
+.step.in .n::after{content:"";display:block;width:28px;height:3px;border-radius:2px;background:var(--c);margin-top:10px}
+.step h3{font-size:21px;margin:12px 0 8px;letter-spacing:-.02em}
 .step p{margin:0;color:var(--mt);font-size:15px;max-width:240px}
 @media(max-width:860px){.steps{grid-template-columns:1fr 1fr;gap:0}.step{margin-right:0;padding-right:20px;border-right:0;border-bottom:1px solid var(--line);padding-bottom:28px}}
 @media(max-width:520px){.steps{grid-template-columns:1fr}}
@@ -500,7 +501,8 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 .fq h2{font-size:clamp(36px,4.4vw,58px);font-weight:800;letter-spacing:-.05em;margin-top:16px}
 .fq .intro{color:#A9AACB;margin:20px 0 0}
 .fq .intro a{color:var(--c)}
-.acc{border-top:1px solid var(--dl)}
+.acc{border-top:0}
+.acc h3.fg{font-family:var(--h);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--c);margin:34px 0 4px;padding-bottom:10px;border-bottom:1px solid var(--dl)}.acc h3.fg:first-child{margin-top:0}
 .acc h3{margin:0;font-size:inherit;letter-spacing:0;font-family:Inter,sans-serif;color:#fff}
 .acc button:hover{color:var(--c)}
 .acc button{width:100%;display:flex;justify-content:space-between;gap:20px;align-items:center;text-align:left;background:none;border:0;border-bottom:1px solid var(--dl);padding:22px 0;font-size:17px;font-weight:500;min-height:44px}
@@ -542,6 +544,10 @@ form{background:#fff;border-radius:22px;padding:clamp(22px,3vw,36px);box-shadow:
 .fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--n);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(32,232,228,.35)}
 .fld input:user-invalid,.fld textarea:user-invalid{border-color:#c0392b}
 .err{font-size:12.5px;color:#b0281a;min-height:0}
+.more-f summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--n);padding:6px 0;min-height:44px;display:flex;align-items:center;gap:8px}
+.more-f summary em{font-style:normal;color:var(--mu);font-weight:400}
+.more-f .mf{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:12px}
+@media(max-width:560px){.more-f .mf{grid-template-columns:1fr}}
 .fend{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:6px}
 .fend .small{max-width:340px}
 #done{--hc:#fff;background:var(--n);color:#fff;border-radius:22px;padding:clamp(24px,3vw,40px);display:grid;gap:18px}
@@ -566,16 +572,18 @@ form{background:#fff;border-radius:22px;padding:clamp(22px,3vw,36px);box-shadow:
     <div>
       <form id="enq" novalidate>
         <div class="fld"><label for="f-name">Full name</label><input id="f-name" name="name" autocomplete="name" required><span class="err" id="e-name"></span></div>
-        <div class="fld"><label for="f-biz">Business name</label><input id="f-biz" name="business" autocomplete="organization" required><span class="err" id="e-biz"></span></div>
-        <div class="fld"><label for="f-email">Email address</label><input id="f-email" name="email" type="email" autocomplete="email" required><span class="err" id="e-email"></span></div>
         <div class="fld"><label for="f-wa">WhatsApp number</label><input id="f-wa" name="whatsapp" type="tel" autocomplete="tel" placeholder="e.g. 0803 000 0000" required pattern="[\d\s\+\(\)\-]{10,}"><span class="err" id="e-wa"></span></div>
-        <div class="fld"><label for="f-ind">Business industry <em>(optional)</em></label><input id="f-ind" name="industry" placeholder="e.g. Real estate, fashion, healthcare"></div>
-        <div class="fld"><label for="f-svc">Service required</label><select id="f-svc" name="service" required></select><span class="err" id="e-svc"></span></div>
-        <div class="fld"><label for="f-des">Selected website design <em>(if applicable)</em></label><select id="f-des" name="design"></select></div>
-        <div class="fld"><label for="f-pkg">Selected package</label><select id="f-pkg" name="package"></select></div>
-        <div class="fld w"><label for="f-desc">Project description</label><textarea id="f-desc" name="description" required placeholder="What does your business do, and what should the website help you achieve?"></textarea><span class="err" id="e-desc"></span></div>
-        <div class="fld w"><label for="f-add">Additional requirements <em>(optional)</em></label><textarea id="f-add" name="additional" placeholder="Pages, features, deadlines, content you already have"></textarea></div>
-        <div class="fend"><span class="small">Your details stay in this browser and in the message you send. Nothing is shared until you send it.</span><button class="btn b-dk" type="submit" id="sub">Prepare my enquiry <span aria-hidden="true">→</span></button></div>
+        <div class="fld w"><label for="f-svc">Service</label><select id="f-svc" name="service" required></select><span class="err" id="e-svc"></span></div>
+        <div class="fld w"><label for="f-desc">Message</label><textarea id="f-desc" name="description" required placeholder="Tell us a little about your business and what you need."></textarea><span class="err" id="e-desc"></span></div>
+        <details class="more-f fld w"><summary>Add more details <em>(optional)</em></summary><div class="mf">
+          <div class="fld"><label for="f-biz">Business name</label><input id="f-biz" name="business" autocomplete="organization"></div>
+          <div class="fld"><label for="f-email">Email address</label><input id="f-email" name="email" type="email" autocomplete="email"><span class="err" id="e-email"></span></div>
+          <div class="fld"><label for="f-ind">Business industry</label><input id="f-ind" name="industry" placeholder="e.g. Real estate, fashion, healthcare"></div>
+          <div class="fld"><label for="f-pkg">Package</label><select id="f-pkg" name="package"></select></div>
+          <div class="fld w"><label for="f-des">Design you liked</label><select id="f-des" name="design"></select></div>
+          <div class="fld w"><label for="f-add">Anything else</label><textarea id="f-add" name="additional" placeholder="Pages, features, deadlines, content you already have"></textarea></div>
+        </div></details>
+        <div class="fend"><span class="small">Nothing is sent until you press send in WhatsApp.</span><button class="btn b-dk" type="submit" id="sub">Continue on WhatsApp <span aria-hidden="true">→</span></button></div>
       </form>
       <div id="done" hidden tabindex="-1"></div>
     </div>
@@ -610,6 +618,7 @@ footer{background:var(--wh);color:var(--mt);padding:70px 0 120px;font-size:14px;
 body.hasbar #wafab{bottom:92px}
 #bar{position:fixed;left:50%;bottom:16px;z-index:55;transform:translate(-50%,140%);transition:transform .45s cubic-bezier(.2,.7,.2,1);background:var(--n);color:#fff;border-radius:999px;padding:8px 8px 8px 20px;display:flex;gap:14px;align-items:center;box-shadow:0 18px 40px rgba(0,0,0,.3);max-width:calc(100vw - 24px);width:max-content}
 #bar.show{transform:translate(-50%,0)}
+#bar{display:none!important}
 #bar .t{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #bar .t b{font-weight:600}#bar .t span{color:var(--c)}
 #bar .x{width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;flex:none}
@@ -717,9 +726,9 @@ const BRAND_TIERS = ['brandBasic','brandStandard','brandFull'];
 
 /* Collections — the gallery is organised ONLY by these, never by industry */
 const COLLECTIONS = {
-  basic:{tab:'Basic Websites', h:'Simple websites. Thoughtfully designed.', p:'Explore professional website designs for businesses and individuals looking to establish a strong online presence without overcomplicating things.', chip:'Delivered in 2–3 days'},
-  standard:{tab:'Standard Websites', h:'More room to grow.', p:'For growing businesses that need a more detailed, polished and feature-rich digital presence.', chip:'Standard · Ecommerce'},
-  brand:{tab:'Brand Identity', h:'Make your brand recognisable.', p:'Explore distinctive brand identities and visual systems designed to give businesses a consistent and memorable presence.', chip:'Logo · Identity · Collateral'}
+  basic:{tab:'Basic Websites', h:'Simple websites. Thoughtfully designed.', p:'Explore professional website designs for businesses and individuals looking to establish a strong online presence without overcomplicating things.', chip:'Delivered in 2–3 days', meta:'₦250,000 · 2–3 days'},
+  standard:{tab:'Standard Websites', h:'More room to grow.', p:'For growing businesses that need a more detailed, polished and feature-rich digital presence.', chip:'Standard · Ecommerce', meta:'from ₦550,000 · 2–3 days', sub:'Standard Website ₦550,000 · Ecommerce Website ₦650,000'},
+  brand:{tab:'Brand Identity', h:'Make your brand recognisable.', p:'Explore distinctive brand identities and visual systems designed to give businesses a consistent and memorable presence.', chip:'Logo · Identity · Collateral', meta:'from ₦250,000 · 3 tiers'}
 };
 
 /* Showcase designs. To use a real screenshot set image:'path/to/desktop.jpg' (and mobileImage for the phone view).
@@ -787,30 +796,25 @@ const BRANDS = [
 
 const WHY = [
  ['Brands and websites under one roof','Your logo, colours and website designed together, so everything looks like one business.'],
- ['Clear, transparent pricing','Fixed prices for every website package and branding tier, so you know the cost upfront.'],
- ['Designed around your business','Your colours, words, photos and goals, not a copy of someone else\'s brand or site.'],
- ['Mobile-first experiences','Websites, flyers and social assets designed for the phones your customers use first.'],
- ['Built to win customers','Every page and every flyer points to a next step: call, book, order or enquire.'],
- ['Modern technology and AI','From WhatsApp and analytics to AI customer support and custom platforms.'],
- ['Direct communication and support','You talk to the people designing your brand and building your website.']
+ ['Clear, fixed pricing','Every website package and branding tier has a set price, so you know the cost before you start.'],
+ ['Designed around your business','Your colours, words, photos and goals, never a copy of someone else\'s brand or site.'],
+ ['Direct communication','You talk straight to the people designing your brand and building your website, on WhatsApp.']
 ];
 
-/* FAQ — answers about timelines, subscriptions and terms depend on business terms; edit freely */
+/* FAQ, grouped. Answers about timelines and subscriptions depend on business terms; edit freely */
 const FAQ = [
- ['Can I customise any design in the gallery?','Yes. Every website design can be adapted with your brand colours, typography, imagery and content, and sections can be added, removed or rearranged within your package. The brand identity concepts are examples of our work: your own identity is designed from scratch around your business. Major structural changes or extra functionality are scoped and quoted separately.'],
- ['Are these ready-made templates?','No. The website designs are starting points created by Em & A Studios, and we rebuild your chosen design around your brand, content and requirements. The brand identities shown are demo concepts that show the range of what each branding tier delivers.'],
- ['What is included in each website package?','Basic (₦250,000) covers up to 5 pages with contact form, WhatsApp, maps, analytics and basic SEO. Standard (₦550,000) covers up to 7 pages with booking, a blog or portfolio and advanced animations. Ecommerce (₦650,000) adds a catalogue of up to 30 products, cart, checkout, payments and customer accounts.'],
- ['What is included in each branding tier?','Basic Branding (₦250,000) covers your logo, typography, colours, mockups, 2 sample flyers, a 5-page micro guideline and a brand sheet. Standard Branding (₦500,000) adds 5 flyers, a 30-page guideline and a 45-minute strategy meeting. Full Branding (₦1,500,000) adds a 10-flyer social media pack, a 60+ page guideline, logo animation, a logo presentation video, a tagline voice-over and two 60-minute strategy meetings.'],
- ['Can I get a brand identity and a website together?','Yes. Choose a branding tier and a website package, and mention both in your enquiry. Your new identity then shapes the colours, typography and imagery of your website, so everything launches looking like one brand.'],
- ['How long does it take?','Basic websites take 2–3 days, and Standard and Ecommerce websites around 3 days once your content is ready. Ecommerce also depends on payment gateway approval. Branding timelines depend on your tier and on feedback rounds, and are confirmed in your quote. Custom projects have their own timeline, agreed with you.'],
- ['What do I need to provide?','For a website, you provide your text and photos. For a brand identity, you tell us about your business, your customers and the feel you want. Let us know if you need help preparing content and we will discuss options with you.'],
- ['Is hosting included in the subscription?','The Basic Website and Ecommerce packages include a 12-month subscription. Exactly what it covers, including hosting, domain and renewal terms, is confirmed in writing in your quote before work begins.'],
- ['Can I request extra pages or brand assets?','Yes. Extra website pages, flyers or other brand assets beyond your package can be added and will be quoted before work begins.'],
- ['Can I request a completely new website design?','Yes. Our Custom Website Design service starts from ₦1,000,000 and begins with discovery, so the design is created entirely around your business.'],
- ['Do you build ecommerce websites?','Yes. The Ecommerce Website package is ₦650,000 and includes product setup for up to 30 products, cart, checkout, payment gateway integration, order management and customer accounts.'],
- ['Can you integrate AI into my website?','Yes. The Ecommerce package includes automated AI customer support, and our Custom Web Solutions cover LLM-powered and AI-powered web applications, assistants and automation.'],
- ['What happens after delivery?','For websites, we hand over the site with admin access. Standard websites include 30 days of post-launch support, and Ecommerce websites include training and 60 days of support. For brand identities, you receive the files listed in your tier, from your logo and brand sheet to your guideline. Ongoing support can be discussed with you.'],
- ['How do I get started?','Browse the gallery, then select "Customise This Design" on a website or "Choose" on a branding tier, or go straight to the enquiry form. Your enquiry opens in WhatsApp so you can talk to us directly.']
+ {g:'Websites', items:[
+  ['What is included in each website package?','Basic (₦250,000) covers up to 5 pages with contact form, WhatsApp, maps, analytics and basic SEO. Standard (₦550,000) covers up to 7 pages with booking, a blog or portfolio and advanced animations. Ecommerce (₦650,000) adds a catalogue of up to 30 products, cart, checkout, payments and customer accounts.'],
+  ['How long does a website take?','Basic websites take 2–3 days, and Standard and Ecommerce websites around 3 days once your content is ready. Ecommerce also depends on payment gateway approval.'],
+  ['Is hosting included?','The Basic Website and Ecommerce packages include a 12-month subscription. Exactly what it covers, including hosting, domain and renewal terms, is confirmed in writing in your quote before work begins.']]},
+ {g:'Branding', items:[
+  ['What is included in each branding tier?','Basic Branding (₦250,000) covers your logo, typography, colours, mockups, 2 sample flyers, a 5-page micro guideline and a brand sheet. Standard Branding (₦500,000) adds 5 flyers, a 30-page guideline and a 45-minute strategy meeting. Full Branding (₦1,500,000) adds a 10-flyer social media pack, a 60+ page guideline, logo animation, a logo presentation video, a tagline voice-over and two 60-minute strategy meetings.'],
+  ['How long does a brand identity take?','It depends on your tier and on how quickly feedback comes back. Your timeline is confirmed in your quote before work begins.'],
+  ['Can I get a brand identity and a website together?','Yes. Choose a branding tier and a website package, and mention both in your enquiry. Your new identity then shapes the colours, typography and imagery of your website.']]},
+ {g:'General', items:[
+  ['Can I customise any design in the gallery?','Yes. Every website design can be adapted with your colours, typography, imagery and content within your package. The brand identities shown are examples: your own identity is designed from scratch around your business.'],
+  ['What do I need to provide?','For a website, your text and photos. For a brand identity, a short brief about your business, your customers and the feel you want. If you need help preparing content, tell us and we will discuss options.'],
+  ['How do I get started?','Pick a design or a branding tier, or go straight to the enquiry form. Your enquiry opens in WhatsApp so you can talk to us directly.']]}
 ];
 
 /* ===================== helpers ===================== */
@@ -866,12 +870,7 @@ const observe=root=>root.querySelectorAll('.pv[data-w]').forEach(p=>ro.observe(p
 /* ===================== gallery ===================== */
 let tab='all', q='', expanded={};
 function card(x){const b=isBrand(x);
- const lab=b?'Brand Identity':pkgLabel(x);
- return `<article class="card rv" data-id="${x.id}">
-  <button class="pvb" data-open="${x.id}" aria-label="Explore ${esc(x.name)}"><span class="demo">Demo concept</span>${frame(x)}<span class="hov">${b?'Explore Identity':'Explore Design'} →</span></button>
-  <div class="meta"><h4>${esc(x.name)}</h4><span class="tag${x.pkg==='ecommerce'?' e':''}">${lab}</span><p>${esc(x.desc)}</p></div>
-  <div class="acts">${b?'':`<span>${pageTxt(x)}</span><span>·</span>`}<span>${b?'From '+N(PKG.brandBasic.price):N(PKG[x.pkg].price)}</span>
-  <button class="lk" data-open="${x.id}">${b?'Explore Identity':'Explore Design'}</button><button class="lk" data-pick="${x.id}">${b?'Request Brand Identity':'Customise This Design'}</button>${b?'':x.live?`<a class="lk" href="${esc(x.live)}" target="_blank" rel="noopener">View Live Site <span aria-hidden="true">↗</span></a>`:`<span class="lk off" aria-disabled="true">Live site coming soon</span>`}</div></article>`}
+ return `<a class="card rv" href="#" data-open="${x.id}" data-id="${x.id}" aria-label="Explore ${esc(x.name)}">${frame(x)}<div class="meta"><h4>${esc(x.name)}</h4><p>${esc(x.type||x.desc)}</p></div><span class="go">${b?'Explore identity':'Explore design'} <span aria-hidden="true">→</span></span></a>`}
 function match(x){if(!q)return true;const s=(x.name+' '+x.desc+' '+(x.type||'')+' '+(isBrand(x)?'brand identity logo':pkgLabel(x))).toLowerCase();return q.split(/\s+/).every(w=>s.includes(w))}
 function renderTabs(){const cnt={all:DESIGNS.length+BRANDS.length,basic:DESIGNS.filter(d=>d.col==='basic').length,standard:DESIGNS.filter(d=>d.col==='standard').length,brand:BRANDS.length};
  $('#tabs').innerHTML=[['all','All designs'],['basic','Basic Websites'],['standard','Standard Websites'],['brand','Brand Identity']].map(([k,l])=>`<button class="tab" data-tab="${k}" aria-pressed="${tab===k}">${l}<small>${cnt[k]}</small></button>`).join('')}
@@ -894,7 +893,7 @@ function renderGallery(){
   const lim=(tab==='all'&&!expanded[k]&&!q)?4:items.length;
   const C=COLLECTIONS[k];
   const pk=k==='basic'?`<b>Basic Website — ${N(PKG.basic.price)}</b><span class="chip">${C.chip}</span>`:k==='standard'?`<b>${N(PKG.standard.price)} · ${N(PKG.ecommerce.price)}</b><span>Standard Website · Ecommerce Website</span>`:`<b>From ${N(PKG.brandBasic.price)}</b><span class="chip">3 branding tiers</span>`;
-  html+=`<div class="col" id="col-${k}"><div class="col-h rv"><div><div class="lab"><span style="color:var(--c)">0${({basic:1,standard:2,brand:3})[k]}</span>&nbsp;&nbsp;${C.tab}</div><h3>${C.h}</h3><p>${C.p}</p></div><div class="pk">${pk}</div></div>
+  html+=`<div class="col" id="col-${k}"><div class="col-h rv"><h3><span class="cn">0${({basic:1,standard:2,brand:3})[k]}</span>${C.tab}<span class="cm"> · ${C.meta}</span></h3>${C.sub?`<p class="csub">${C.sub}</p>`:''}</div>
    ${k==='brand'?brandCarousel(items):`<div class="grid">${items.slice(0,lim).map(card).join('')}</div>`}
    ${k!=='brand'&&lim<items.length?`<div class="more"><button class="btn b-ln" data-all="${k}">View all ${items.length} ${C.tab.toLowerCase()}</button></div>`:''}</div>`}
  $('#gallery').innerHTML=total?html:`<div class="empty">No designs match “${esc(q)}”. <button class="btn b-ln" style="color:#fff;margin-left:8px" id="clr">Clear search</button></div>`;
@@ -946,7 +945,7 @@ function renderOffers(){const cs=$('#offers');
 
 /* ===================== why + faq ===================== */
 $('#why').innerHTML=WHY.map(([t,d])=>`<div class="rv"><b>${t}</b><p>${d}</p></div>`).join('');
-$('#faqs').innerHTML=FAQ.map(([qq,a],i)=>`<div><h3><button aria-expanded="false" aria-controls="fp${i}" id="fb${i}">${esc(qq)}<i aria-hidden="true"></i></button></h3><div class="pn" id="fp${i}" role="region" aria-labelledby="fb${i}"><div><p>${esc(a)}</p></div></div></div>`).join('');
+{let n=0;$('#faqs').innerHTML=FAQ.map(G=>`<h3 class="fg">${G.g}</h3>`+G.items.map(([qq,a])=>{const i=n++;return `<div><h3><button aria-expanded="false" aria-controls="fp${i}" id="fb${i}">${esc(qq)}<i aria-hidden="true"></i></button></h3><div class="pn" id="fp${i}" role="region" aria-labelledby="fb${i}"><div><p>${esc(a)}</p></div></div></div>`}).join('')).join('')}
 $('#faqs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',!o);$('#'+b.getAttribute('aria-controls')).classList.toggle('open',!o)});
 
 /* ===================== selection state ===================== */
@@ -965,7 +964,7 @@ function renderBar(){const bar=$('#bar');
  if(st.sel){sc.hidden=false;sc.innerHTML=`${x?frame(x):'<div class="pv" style="display:grid;place-items:center;background:#fff;padding:8px"><img src="logo.jpg" alt="" style="width:100%;height:auto"></div>'}<div><span>Your selection</span><b>${x?esc(x.name):PKG[st.sel.svc].name}</b><span>${PKG[selKey()].name}${priceOf(selKey())?' · '+priceOf(selKey()):''}</span><br><button data-clear>Change selection</button></div>`;observe(sc)}else sc.hidden=true;
  setWA();}
 let heroOut=false,formIn=false;
-function updateBarVis(){const mobile=matchMedia('(max-width:900px)').matches;const show=formIn?false:st.sel?heroOut:(mobile&&heroOut);
+function updateBarVis(){const mobile=matchMedia('(max-width:900px)').matches;const show=false; /* selection bar turned off on all screens */
  $('#bar').classList.toggle('show',show);document.body.classList.toggle('hasbar',show)}
 
 /* ===================== form ===================== */
@@ -987,13 +986,13 @@ for(const [k,v] of Object.entries(st.form)){const el=form.elements[k];if(el&&el.
 form.addEventListener('input',e=>{const el=e.target;if(el.name&&el.tagName!=='SELECT'){st.form[el.name]=el.value;store.set(st)}const er=$('#e-'+el.id.slice(2));if(er&&el.validity.valid)er.textContent=''});
 function msgFor(data){const x=data.design?byId(data.design):null;const L=[
  'Hello Em & A Studios, I would like to start a project.','',
- 'Name: '+data.name,'Business: '+data.business,
+ 'Name: '+data.name,data.business?'Business: '+data.business:null,
  data.industry?'Industry: '+data.industry:null,
  'Service: '+(PKG[data.service]?PKG[data.service].name:'Not sure yet'),
  'Package: '+(data.package?PKG[data.package].name+(priceOf(data.package)?' ('+priceOf(data.package)+')':''):'Not sure yet'),
  x?'Selected design: '+x.name+' (demo concept)':null,
- 'Email: '+data.email,'WhatsApp: '+data.whatsapp,'',
- 'Project: '+data.description,
+ data.email?'Email: '+data.email:null,'WhatsApp: '+data.whatsapp,'',
+ 'Message: '+data.description,
  data.additional?'Additional requirements: '+data.additional:null];
  return L.filter(l=>l!==null).join('\n')}
 function quickMsg(){const s=st.sel;const x=s&&s.id?byId(s.id):null;
@@ -1002,7 +1001,7 @@ function quickMsg(){const s=st.sel;const x=s&&s.id?byId(s.id):null;
  if(st.form.name)m+='. My name is '+st.form.name;
  return m+'. Could we talk about my project?'}
 function setWA(){$('#wafab').href=waLink(quickMsg(),st.sel?waKind(st.sel.svc,st.sel.tier):'web')}
-const errs={name:'Please enter your name.',biz:'Please enter your business name.',email:'Please enter a valid email address.',wa:'Please enter a WhatsApp number we can reach you on.',svc:'Please choose a service.',desc:'Tell us a little about the project.'};
+const errs={name:'Please enter your name.',email:'Please enter a valid email address.',wa:'Please enter a WhatsApp number we can reach you on.',svc:'Please choose a service.',desc:'Tell us a little about the project.'};
 form.addEventListener('submit',async e=>{e.preventDefault();
  let first=null;for(const k of Object.keys(errs)){const el=$('#f-'+k);const ok=el.checkValidity();$('#e-'+k).textContent=ok?'':errs[k];el.setAttribute('aria-invalid',!ok);if(!ok&&!first)first=el}
  if(first){first.focus();return}
@@ -1018,7 +1017,7 @@ form.addEventListener('submit',async e=>{e.preventDefault();
   :`<div class="lab" style="color:var(--c)">One last step</div><h3>Your enquiry is ready to send.</h3><p>It hasn't been sent yet. Tap the button below to open WhatsApp with your message filled in, then press send.</p>`;
  d.innerHTML+=`<pre>${esc(msg)}</pre><div class="row"><a class="btn b-acc" href="${link}" target="_blank" rel="noopener">Send on WhatsApp →</a><button class="btn b-ln" id="cp">Copy message</button><button class="btn b-ln" id="ed">Edit enquiry</button></div><span class="small" id="cpm" role="status"></span>`;
  form.hidden=true;d.hidden=false;d.focus();
- btn.disabled=false;btn.innerHTML='Prepare my enquiry <span aria-hidden="true">→</span>';
+ btn.disabled=false;btn.innerHTML='Continue on WhatsApp <span aria-hidden="true">→</span>';
  $('#cp').onclick=async()=>{try{await navigator.clipboard.writeText(msg);$('#cpm').textContent='Message copied.'}catch(_){$('#cpm').textContent='Copy not available here. Select the text above instead.'}};
  $('#ed').onclick=()=>{d.hidden=true;form.hidden=false;$('#f-name').focus()};
 });
@@ -1080,12 +1079,12 @@ document.addEventListener('click',e=>{
  else if(t.dataset.all){tab=t.dataset.all;renderTabs();renderGallery();setTabHash();$('#explore .tools').scrollIntoView({block:'start'})}
  else if(t.dataset.tabgo){tab=t.dataset.tabgo;renderTabs();renderGallery();setTabHash()}
  else if(t.dataset.view){openDetail($('#pnl').dataset.id,t.dataset.view)}
- else if(t.id==='clr'){q='';$('#q').value='';renderGallery()}
+ else if(t.id==='clr'){q='';renderGallery()}
 });
 document.addEventListener('keydown',e=>{if(!$('#mod').classList.contains('open'))return;
  if(e.key==='Escape')closeModal();
  if(e.key==='Tab'){const f=[...$('#pnl').querySelectorAll('button,a[href]')];if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
-let qt;$('#q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{q=e.target.value.trim().toLowerCase();renderGallery()},160)});
+
 $('#burg').addEventListener('click',()=>{const o=$('#mnav').classList.toggle('open');$('#burg').setAttribute('aria-expanded',o)});
 
 
@@ -1116,7 +1115,7 @@ const TAB_HASH={basic:'basic-websites',standard:'standard-websites',brand:'brand
 const TAB_NAME={all:'all designs',basic:'Basic Websites',standard:'Standard Websites',brand:'Brand Identity'};
 function shareLabel(){$('#shareTx').textContent=tab==='all'?'Copy link':'Copy link to '+TAB_NAME[tab];$('#shst').textContent=''}
 function setTabHash(){try{history.replaceState(null,'',tab==='all'?location.pathname+location.search:'#'+TAB_HASH[tab])}catch(e){}shareLabel()}
-function applyHash(){const k=Object.keys(TAB_HASH).find(k=>TAB_HASH[k]===location.hash.slice(1));if(!k)return;tab=k;q='';$('#q').value='';renderTabs();renderGallery();shareLabel();requestAnimationFrame(()=>$('#explore .tools').scrollIntoView({block:'start'}))}
+function applyHash(){const k=Object.keys(TAB_HASH).find(k=>TAB_HASH[k]===location.hash.slice(1));if(!k)return;tab=k;q='';renderTabs();renderGallery();shareLabel();requestAnimationFrame(()=>$('#explore .tools').scrollIntoView({block:'start'}))}
 addEventListener('hashchange',applyHash);
 $('#share').addEventListener('click',async()=>{const link=CONFIG.siteUrl+(tab==='all'?'#explore':'#'+TAB_HASH[tab]);
  try{await navigator.clipboard.writeText(link);$('#shareTx').textContent='Link copied';$('#shst').textContent=link;setTimeout(shareLabel,2500)}
