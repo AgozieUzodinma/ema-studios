@@ -894,7 +894,7 @@ function renderGallery(){
   const lim=(tab==='all'&&!expanded[k]&&!q)?4:items.length;
   const C=COLLECTIONS[k];
   const pk=k==='basic'?`<b>Basic Website — ${N(PKG.basic.price)}</b><span class="chip">${C.chip}</span>`:k==='standard'?`<b>${N(PKG.standard.price)} · ${N(PKG.ecommerce.price)}</b><span>Standard Website · Ecommerce Website</span>`:`<b>From ${N(PKG.brandBasic.price)}</b><span class="chip">3 branding tiers</span>`;
-  html+=`<div class="col" id="col-${k}"><div class="col-h rv"><div><div class="lab">${C.tab}</div><h3>${C.h}</h3><p>${C.p}</p></div><div class="pk">${pk}</div></div>
+  html+=`<div class="col" id="col-${k}"><div class="col-h rv"><div><div class="lab"><span style="color:var(--c)">0${({basic:1,standard:2,brand:3})[k]}</span>&nbsp;&nbsp;${C.tab}</div><h3>${C.h}</h3><p>${C.p}</p></div><div class="pk">${pk}</div></div>
    ${k==='brand'?brandCarousel(items):`<div class="grid">${items.slice(0,lim).map(card).join('')}</div>`}
    ${k!=='brand'&&lim<items.length?`<div class="more"><button class="btn b-ln" data-all="${k}">View all ${items.length} ${C.tab.toLowerCase()}</button></div>`:''}</div>`}
  $('#gallery').innerHTML=total?html:`<div class="empty">No designs match “${esc(q)}”. <button class="btn b-ln" style="color:#fff;margin-left:8px" id="clr">Clear search</button></div>`;
